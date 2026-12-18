@@ -1,0 +1,434 @@
+/* =========================================
+   RESPONSIVE DESIGN
+   ATTAURRAHMAN IBRAHIM GATA PORTFOLIO
+========================================= */
+
+/* Tablets and smaller laptops */
+@media (max-width: 1024px) {
+  .container {
+    width: min(100% - 40px, var(--container-width));
+  }
+
+  .section {
+    padding-block: 80px;
+  }
+}
+
+/* Tablets and large phones */
+@media (max-width: 768px) {
+  .container {
+    width: min(100% - 36px, var(--container-width));
+  }
+
+  .section {
+    padding-block: 68px;
+  }
+
+  .section-heading {
+    margin-bottom: 34px;
+  }
+
+  h1 {
+    font-size: clamp(2.6rem, 10vw, 4rem);
+  }
+
+  h2 {
+    font-size: clamp(1.9rem, 7vw, 2.7rem);
+  }
+}
+
+/* Small smartphones */
+@media (max-width: 480px) {
+  .container {
+    width: min(100% - 32px, var(--container-width));
+  }
+
+  .section {
+    padding-block: 56px;
+  }
+
+  .section-heading {
+    margin-bottom: 28px;
+  }
+
+  .card {
+    padding: 22px;
+  }
+
+  .btn {
+    min-height: 46px;
+    padding: 11px 17px;
+  }
+}
+
+/* Landscape phones */
+@media (max-height: 500px) and (orientation: landscape) {
+  .section {
+    padding-block: 48px;
+  }
+}
+
+/* Homepage hero responsiveness */
+
+@media (max-width: 1024px) {
+  .hero-container {
+    gap: 45px;
+  }
+
+  .hero-visual {
+    max-width: 380px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-section {
+    padding-block: 75px 85px;
+  }
+
+  .hero-container {
+    grid-template-columns: 1fr;
+    gap: 55px;
+  }
+
+  .hero-content {
+    max-width: 100%;
+  }
+
+  .hero-visual {
+    width: min(100%, 420px);
+    justify-self: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-section {
+    padding-block: 60px 70px;
+  }
+
+  .hero-actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+  }
+
+  .hero-visual {
+    padding: 15px;
+  }
+
+  .hero-note {
+    font-size: 0.62rem;
+  }
+}
+
+/* Homepage introduction responsiveness */
+
+@media (max-width: 768px) {
+  .intro-section {
+    padding-block: 75px;
+  }
+
+  .intro-container {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+}
+
+@media (max-width: 480px) {
+  .intro-section {
+    padding-block: 60px;
+  }
+
+  .intro-lead {
+    font-size: 1.05rem;
+  }
+}
+
+/* Featured projects responsiveness */
+
+@media (max-width: 768px) {
+  .projects-section {
+    padding-block: 75px;
+  }
+
+  .projects-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 32px;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-card-exploration {
+    grid-column: auto;
+    display: block;
+  }
+}
+
+@media (max-width: 480px) {
+  .projects-section {
+    padding-block: 60px;
+  }
+
+  .project-info {
+    padding: 22px;
+  }
+
+  .project-visual {
+    min-height: 190px;
+  }
+}
+
+/* Technical expertise responsiveness */
+
+@media (max-width: 768px) {
+  .expertise-section {
+    padding-block: 75px;
+  }
+
+  .expertise-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .expertise-card {
+    padding: 27px;
+  }
+}
+
+@media (max-width: 480px) {
+  .expertise-section {
+    padding-block: 60px;
+  }
+
+  .expertise-card {
+    padding: 23px;
+  }
+
+  .expertise-footer p {
+    font-size: 0.65rem;
+  }
+}
+
+/* Science and innovation responsiveness */
+
+@media (max-width: 768px) {
+  .science-section {
+    padding-block: 75px;
+  }
+
+  .science-heading {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .science-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .science-card {
+    padding: 27px;
+  }
+}
+
+@media (max-width: 480px) {
+  .science-section {
+    padding-block: 60px;
+  }
+
+  .science-card {
+    padding: 23px;
+  }
+}
+
+/* Professional journey responsiveness */
+
+@media (max-width: 768px) {
+  .journey-section {
+    padding-block: 75px;
+  }
+
+  .journey-timeline {
+    padding-left: 27px;
+  }
+
+  .journey-marker {
+    left: -33px;
+  }
+
+  .journey-item {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    padding-bottom: 40px;
+  }
+}
+
+@media (max-width: 480px) {
+  .journey-section {
+    padding-block: 60px;
+  }
+
+  .journey-content h3 {
+    font-size: 1.1rem;
+  }
+}
+
+/* Contact section responsiveness */
+
+@media (max-width: 768px) {
+  .contact-section {
+    padding-block: 75px;
+  }
+
+  .contact-panel {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    padding: 35px;
+  }
+
+  .contact-details {
+    padding-left: 0;
+    padding-top: 30px;
+    border-left: none;
+    border-top: 1px solid var(--border-color);
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-section {
+    padding-block: 60px;
+  }
+
+  .contact-panel {
+    padding: 25px 20px;
+  }
+
+  .contact-actions {
+    flex-direction: column;
+  }
+
+  .contact-actions .btn {
+    width: 100%;
+  }
+}
+
+/* Site footer responsiveness */
+
+@media (max-width: 768px) {
+  .site-footer {
+    padding-top: 55px;
+  }
+
+  .footer-main {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 40px;
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer-main {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px 20px;
+  }
+
+  .footer-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+/* =========================================
+   MOBILE NAVIGATION
+========================================= */
+
+@media (max-width: 900px) {
+  .header-container {
+    position: relative;
+    min-height: 72px;
+    gap: 14px;
+  }
+
+  /* Hide the separate desktop contact link */
+  .header-cta {
+    display: none;
+  }
+
+  /* Show the hamburger button */
+  .menu-toggle {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    cursor: pointer;
+  }
+
+  /* Dropdown navigation panel */
+  .main-navigation {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    display: none;
+    padding: 12px 18px 20px;
+    background: var(--bg-primary);
+    border-top: 1px solid var(--border-color);
+    border-bottom: 1px solid var(--border-color);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+  }
+
+  .main-navigation.open {
+    display: block;
+  }
+
+  .nav-menu {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+  }
+
+  .nav-menu li {
+    width: 100%;
+  }
+
+  .nav-menu a {
+    display: block;
+    padding: 13px 8px;
+    font-size: 0.95rem;
+  }
+
+  .nav-menu a.active::after {
+    display: none;
+  }
+
+  .nav-menu a.active {
+    color: var(--blue-highlight);
+  }
+}
+
+/* Smaller mobile screens */
+@media (max-width: 480px) {
+  .header-container {
+    min-height: 68px;
+    gap: 10px;
+  }
+
+  .brand-name,
+  .brand-surname {
+    font-size: 1.05rem;
+  }
+
+  .theme-toggle,
+  .menu-toggle {
+    width: 38px;
+    height: 38px;
+  }
+}
