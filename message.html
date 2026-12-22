@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Send a message to Attaurrahman Ibrahim Gata about projects, professional opportunities and collaboration."
+    />
+
+    <title>Send a Message | Attaurrahman Ibrahim Gata</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header class="site-header">
+      <div class="container header-container">
+        <a href="index.html" class="brand">
+          <span class="brand-name"
+            >ATT<span class="brand-divider">/</span>GATA</span
+          >
+          <span class="brand-surname">PERSONAL PORTFOLIO</span>
+        </a>
+
+        <nav class="main-navigation">
+          <ul class="nav-menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="research.html">Research</a></li>
+            <li><a href="learning-lab.html">Learning Lab</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-actions">
+          <button
+            class="theme-toggle"
+            id="theme-toggle"
+            type="button"
+            aria-label="Switch theme"
+            aria-pressed="false"
+          >
+            <span class="theme-icon" aria-hidden="true">☀</span>
+          </button>
+
+          <a href="contact.html" class="btn btn-primary header-cta">
+            Contact
+          </a>
+
+          <button
+            class="menu-toggle"
+            type="button"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- MESSAGE HERO -->
+      <section class="message-hero section">
+        <div class="container">
+          <a href="contact.html" class="text-link message-back-link">
+            ← Back to Contact
+          </a>
+
+          <div class="message-heading">
+            <span class="eyebrow">LET'S CONNECT · SEND AN ENQUIRY</span>
+
+            <h1>
+              Let's have a
+              <span class="text-gradient">conversation.</span>
+            </h1>
+
+            <p>
+              Have an idea, a question, a project or a professional opportunity?
+              Leave me a message. I'd be glad to hear from you.
+            </p>
+          </div>
+
+          <div class="message-layout">
+            <!-- MESSAGE FORM -->
+            <div class="message-form-card">
+              <div class="message-form-heading">
+                <span class="mono">NEW MESSAGE / 01</span>
+                <h2>Send me a message</h2>
+                <p>Fill in the details below to get in touch.</p>
+              </div>
+
+              <form id="contact-message-form">
+                <input
+                  type="hidden"
+                  name="access_key"
+                  value="ecc32729-2e48-4d94-8562-451ffe4f7a90"
+                />
+                <input
+                  type="hidden"
+                  name="from_name"
+                  value="Attaurrahman Ibrahim Gata — Personal Portfolio"
+                />
+                <input
+                  type="checkbox"
+                  name="botcheck"
+                  style="display: none"
+                  tabindex="-1"
+                  autocomplete="off"
+                />
+                <div class="message-field">
+                  <label for="sender-name">Full name</label>
+                  <input
+                    type="text"
+                    id="sender-name"
+                    name="name"
+                    placeholder="Enter your full name"
+                    autocomplete="name"
+                    required
+                  />
+                </div>
+
+                <div class="message-field">
+                  <label for="sender-email">Email address</label>
+                  <input
+                    type="email"
+                    id="sender-email"
+                    name="email"
+                    placeholder="you@example.com"
+                    autocomplete="email"
+                    required
+                  />
+                </div>
+
+                <div class="message-field">
+                  <label for="message-subject">Subject</label>
+                  <input
+                    type="text"
+                    id="message-subject"
+                    name="subject"
+                    placeholder="What is your message about?"
+                    required
+                  />
+                </div>
+
+                <div class="message-field">
+                  <label for="sender-message">Your message</label>
+                  <textarea
+                    id="sender-message"
+                    name="message"
+                    rows="7"
+                    placeholder="Write your message here..."
+                    required
+                  ></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary message-submit">
+                  Send Message
+                </button>
+
+                <p class="message-form-note">
+                  Your details will only be used to respond to your enquiry.
+                </p>
+                <div
+                  id="message-form-result"
+                  class="message-form-note"
+                  role="status"
+                  aria-live="polite"
+                ></div>
+              </form>
+            </div>
+
+            <!-- CONTACT INFORMATION -->
+            <aside class="message-side-card">
+              <span class="eyebrow">CONTACT INFORMATION</span>
+
+              <h2>Other ways to reach me.</h2>
+
+              <p>
+                Prefer direct communication? You can also contact me through
+                these channels.
+              </p>
+
+              <div class="message-side-item">
+                <span class="mono">EMAIL</span>
+                <a href="mailto:nichextechexplorer@gmail.com">
+                  nichextechexplorer@gmail.com
+                </a>
+              </div>
+
+              <div class="message-side-item">
+                <span class="mono">WHATSAPP</span>
+                <a
+                  href="https://wa.me/2349137566732"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Start a WhatsApp conversation ↗
+                </a>
+              </div>
+
+              <div class="message-side-item">
+                <span class="mono">LOCATION</span>
+                <p>Jos, Nigeria</p>
+              </div>
+
+              <div class="message-side-note">
+                <p>
+                  I welcome meaningful conversations about technology, software
+                  development, science, research and collaboration.
+                </p>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-main">
+          <div class="footer-brand">
+            <a href="index.html" class="brand">
+              <span class="brand-name"
+                >ATT<span class="brand-divider">/</span>GATA</span
+              >
+              <span class="brand-surname">PERSONAL PORTFOLIO</span>
+            </a>
+
+            <p>
+              Exploring science, building technology and developing solutions
+              that make a meaningful difference.
+            </p>
+          </div>
+
+          <div class="footer-links">
+            <h3>Explore</h3>
+            <a href="about.html">About</a>
+            <a href="projects.html">Projects</a>
+            <a href="skills.html">Skills</a>
+            <a href="research.html">Research</a>
+            <a href="learning-lab.html">Learning Lab</a>
+          </div>
+
+          <div class="footer-links">
+            <h3>Connect</h3>
+            <a href="contact.html">Contact</a>
+            <a href="mailto:nichextechexplorer@gmail.com">Email</a>
+            <a
+              href="https://www.linkedin.com/in/atta-ur-rahman-ibrahim-gata/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >LinkedIn</a
+            >
+            <a
+              href="https://github.com/Attahurrahman"
+              target="_blank"
+              rel="noopener noreferrer"
+              >GitHub</a
+            >
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>
+            © <span id="current-year"></span> Attaurrahman Ibrahim Gata. All
+            rights reserved.
+          </p>
+
+          <p class="mono">BUILT WITH PURPOSE.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+  </body>
+</html>

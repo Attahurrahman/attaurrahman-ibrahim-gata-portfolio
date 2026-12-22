@@ -432,3 +432,816 @@
     height: 38px;
   }
 }
+
+/* =========================================
+   ABOUT PAGE — RESPONSIVE DESIGN
+========================================= */
+
+/* Tablets and smaller laptops */
+@media (max-width: 900px) {
+  .about-hero {
+    padding-top: 80px;
+    padding-bottom: 65px;
+  }
+
+  .about-story-content {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .about-identity-card {
+    max-width: 600px;
+  }
+
+  .about-interest-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .about-timeline-item {
+    grid-template-columns: 150px 1fr;
+    gap: 24px;
+  }
+
+  .about-direction-content {
+    padding: 40px;
+  }
+}
+
+/* Mobile devices */
+@media (max-width: 600px) {
+  .about-hero {
+    padding-top: 65px;
+    padding-bottom: 55px;
+  }
+
+  .about-hero h1 {
+    font-size: clamp(2.3rem, 10vw, 3.4rem);
+  }
+
+  .about-lead {
+    font-size: 1rem;
+    line-height: 1.8;
+  }
+
+  .about-hero-details {
+    gap: 9px;
+    margin-top: 28px;
+  }
+
+  .about-hero-details span {
+    padding: 8px 10px;
+    font-size: 0.65rem;
+  }
+
+  .about-interest-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .about-interest-card {
+    min-height: auto;
+    padding: 25px;
+  }
+
+  .about-interest-card h3 {
+    margin-top: 20px;
+  }
+
+  .about-timeline-item {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    padding: 26px 0;
+  }
+
+  .about-timeline-item > span {
+    padding-top: 0;
+  }
+
+  .about-direction-content {
+    padding: 28px 22px;
+  }
+
+  .about-direction-content h2 {
+    font-size: 2rem;
+  }
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  .about-interest-card {
+    transition: none;
+  }
+
+  .about-interest-card:hover {
+    transform: none;
+  }
+}
+
+/* =========================================
+   PROJECTS PAGE — RESPONSIVE DESIGN
+========================================= */
+
+/* Tablets and smaller laptops */
+@media (max-width: 900px) {
+  .projects-hero {
+    padding-top: 80px;
+    padding-bottom: 65px;
+  }
+
+  .featured-project-card {
+    grid-template-columns: 1fr;
+  }
+
+  .featured-project-visual {
+    min-height: 380px;
+  }
+
+  .featured-project-info {
+    padding: 36px;
+  }
+
+  .ongoing-project-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .projects-contact-card {
+    padding: 42px;
+  }
+}
+
+/* Mobile devices */
+@media (max-width: 600px) {
+  .projects-hero {
+    padding-top: 65px;
+    padding-bottom: 55px;
+  }
+
+  .projects-hero h1 {
+    font-size: clamp(2.3rem, 10vw, 3.4rem);
+  }
+
+  .projects-lead {
+    font-size: 1rem;
+    line-height: 1.8;
+  }
+
+  .projects-hero-meta {
+    gap: 9px;
+    margin-top: 26px;
+  }
+
+  .projects-hero-meta span {
+    padding: 8px 10px;
+    font-size: 0.63rem;
+  }
+
+  .featured-project-visual {
+    min-height: 330px;
+    padding: 24px;
+  }
+
+  .project-visual-mark {
+    width: 68px;
+    height: 68px;
+    font-size: 1.7rem;
+  }
+
+  .featured-project-info {
+    padding: 28px 22px;
+  }
+
+  .project-status-row {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .featured-project-actions {
+    flex-direction: column;
+  }
+
+  .featured-project-actions .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .projects-placeholder {
+    padding: 28px 22px;
+  }
+
+  .ongoing-project-card {
+    padding: 26px 22px;
+  }
+
+  .projects-contact-card {
+    padding: 30px 22px;
+  }
+
+  .projects-contact-card h2 {
+    font-size: 2rem;
+  }
+}
+
+/* =========================================
+   AL-WAHYAYN CASE STUDY — RESPONSIVE DESIGN
+========================================= */
+
+/* Tablets and smaller laptops */
+@media (max-width: 900px) {
+  .case-study-hero {
+    padding-top: 50px;
+    padding-bottom: 65px;
+  }
+
+  .case-study-meta {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+  }
+
+  .case-study-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .case-study-sidebar {
+    max-width: 650px;
+  }
+
+  .case-study-feature-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .case-study-tech-list {
+    max-width: 650px;
+  }
+}
+
+/* Mobile devices */
+@media (max-width: 600px) {
+  .case-study-hero {
+    padding-top: 35px;
+    padding-bottom: 55px;
+  }
+
+  .case-study-back {
+    margin-bottom: 38px;
+  }
+
+  .case-study-hero h1 {
+    font-size: clamp(2.3rem, 10vw, 3.4rem);
+  }
+
+  .case-study-lead {
+    font-size: 1rem;
+    line-height: 1.8;
+  }
+
+  .case-study-meta {
+    grid-template-columns: 1fr 1fr;
+    gap: 22px 15px;
+    margin-top: 38px;
+  }
+
+  .case-study-meta strong {
+    font-size: 0.82rem;
+  }
+
+  .case-study-section {
+    padding-top: 65px;
+    padding-bottom: 65px;
+  }
+
+  .case-study-main h2,
+  .case-study-narrow h2,
+  .case-study-heading h2 {
+    font-size: 2rem;
+  }
+
+  .case-study-sidebar {
+    padding: 24px 20px;
+  }
+
+  .case-study-feature-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .case-study-feature {
+    min-height: auto;
+    padding: 24px;
+  }
+
+  .case-study-feature h3 {
+    margin-top: 17px;
+  }
+
+  .case-study-contribution-list {
+    padding-left: 20px;
+  }
+
+  .case-study-closing {
+    padding: 65px 0;
+  }
+
+  .case-study-closing-actions {
+    flex-direction: column;
+  }
+
+  .case-study-closing-actions .btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  .case-study-feature {
+    transition: none;
+  }
+
+  .case-study-feature:hover {
+    transform: none;
+  }
+}
+
+/* =========================================
+   SKILLS PAGE — RESPONSIVE DESIGN
+========================================= */
+
+/* Tablets and smaller laptops */
+@media (max-width: 900px) {
+  .skills-hero {
+    padding-top: 80px;
+    padding-bottom: 65px;
+  }
+
+  .skills-grid,
+  .skills-category-grid,
+  .exploration-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .productivity-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .skills-learning-card {
+    padding: 42px;
+  }
+}
+
+/* Mobile devices */
+@media (max-width: 600px) {
+  .skills-hero {
+    padding-top: 65px;
+    padding-bottom: 55px;
+  }
+
+  .skills-hero h1 {
+    font-size: clamp(2.3rem, 10vw, 3.4rem);
+  }
+
+  .skills-lead {
+    font-size: 1rem;
+    line-height: 1.8;
+  }
+
+  .skills-hero-meta {
+    gap: 9px;
+    margin-top: 26px;
+  }
+
+  .skills-hero-meta span {
+    padding: 8px 10px;
+    font-size: 0.62rem;
+  }
+
+  .skills-section {
+    padding-top: 65px;
+    padding-bottom: 65px;
+  }
+
+  .skills-section-heading {
+    margin-bottom: 32px;
+  }
+
+  .skills-section-heading h2 {
+    font-size: 2rem;
+  }
+
+  .skills-grid,
+  .skills-category-grid,
+  .exploration-grid,
+  .productivity-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .skill-card {
+    min-height: auto;
+    padding: 26px;
+  }
+
+  .skill-card h3 {
+    margin-top: 20px;
+  }
+
+  .skills-category-card,
+  .productivity-card,
+  .exploration-card {
+    min-height: auto;
+    padding: 26px;
+  }
+
+  .skills-learning-section,
+  .skills-contact-section {
+    padding-top: 65px;
+    padding-bottom: 65px;
+  }
+
+  .skills-learning-card {
+    padding: 30px 22px;
+  }
+
+  .skills-learning-card h2,
+  .skills-contact-section h2 {
+    font-size: 2rem;
+  }
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  .skill-card,
+  .skills-category-card,
+  .exploration-card {
+    transition: none;
+  }
+
+  .skill-card:hover,
+  .skills-category-card:hover,
+  .exploration-card:hover {
+    transform: none;
+  }
+}
+
+/* =========================================
+   RESEARCH PAGE RESPONSIVENESS
+========================================= */
+
+@media (max-width: 900px) {
+  .research-hero {
+    padding-top: 76px;
+  }
+
+  .research-card-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .research-interest-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .research-direction-card {
+    padding: 42px;
+  }
+}
+
+@media (max-width: 600px) {
+  .research-hero {
+    padding-top: 58px;
+    padding-bottom: 48px;
+  }
+
+  .research-hero h1 {
+    font-size: clamp(2.35rem, 11vw, 3.3rem);
+  }
+
+  .research-lead {
+    font-size: 1rem;
+    line-height: 1.8;
+  }
+
+  .research-hero-meta {
+    gap: 12px 18px;
+    font-size: 0.65rem;
+  }
+
+  .research-section-heading {
+    margin-bottom: 30px;
+  }
+
+  .research-card-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .research-card,
+  .research-interest-card {
+    min-height: auto;
+    padding: 25px;
+  }
+
+  .research-interest-grid {
+    gap: 16px;
+  }
+
+  .research-question {
+    grid-template-columns: 42px 1fr;
+    gap: 12px;
+    padding: 22px 0;
+  }
+
+  .research-question p {
+    font-size: 0.98rem;
+  }
+
+  .research-direction-card {
+    padding: 28px 22px;
+  }
+
+  .research-direction-card h2 {
+    font-size: 2rem;
+  }
+
+  .research-direction-note {
+    font-size: 0.62rem;
+  }
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  .research-card,
+  .research-interest-card {
+    transition: none;
+  }
+
+  .research-card:hover,
+  .research-interest-card:hover {
+    transform: none;
+  }
+}
+
+/* =========================================
+   LEARNING LAB RESPONSIVENESS
+========================================= */
+
+@media (max-width: 900px) {
+  .learning-hero {
+    padding-top: 76px;
+  }
+
+  .learning-intro-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .learning-intro-content {
+    padding-top: 0;
+  }
+
+  .learning-area-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .learning-principles-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .learning-hero {
+    padding-top: 58px;
+    padding-bottom: 48px;
+  }
+
+  .learning-hero h1 {
+    font-size: clamp(2.35rem, 11vw, 3.3rem);
+  }
+
+  .learning-lead {
+    font-size: 1rem;
+    line-height: 1.8;
+  }
+
+  .learning-hero-meta {
+    gap: 12px 18px;
+    font-size: 0.65rem;
+  }
+
+  .learning-section-heading {
+    margin-bottom: 30px;
+  }
+
+  .learning-area-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .learning-area-card,
+  .learning-area-card:last-child {
+    grid-column: auto;
+    min-height: auto;
+    padding: 25px;
+  }
+
+  .learning-subject {
+    grid-template-columns: 38px 1fr;
+    gap: 14px;
+    padding: 22px 0;
+  }
+
+  .learning-subject h3 {
+    font-size: 1.08rem;
+  }
+
+  .learning-subject p {
+    font-size: 0.92rem;
+  }
+
+  .learning-principles-card {
+    padding: 28px 22px;
+  }
+
+  .learning-principles-card h2 {
+    margin-bottom: 30px;
+    font-size: 2rem;
+  }
+
+  .learning-principles-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .learning-contact-card {
+    padding: 28px 22px;
+  }
+
+  .learning-contact-card h2 {
+    font-size: 2rem;
+  }
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  .learning-area-card {
+    transition: none;
+  }
+
+  .learning-area-card:hover {
+    transform: none;
+  }
+}
+
+/* =========================================
+   CONTACT PAGE RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+  .contact-hero {
+    padding-top: 85px;
+  }
+
+  .contact-network-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .contact-collaboration-card {
+    padding: 45px;
+  }
+}
+
+@media (max-width: 600px) {
+  .contact-hero {
+    padding-top: 65px;
+    padding-bottom: 55px;
+  }
+
+  .contact-hero h1 {
+    font-size: clamp(2.5rem, 11vw, 3.5rem);
+  }
+
+  .contact-lead {
+    font-size: 1rem;
+  }
+
+  .contact-hero-meta {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .contact-direct-section,
+  .contact-network-section {
+    padding-top: 50px;
+    padding-bottom: 60px;
+  }
+
+  .contact-direct-grid,
+  .contact-network-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .contact-method-card {
+    padding: 28px 24px;
+  }
+
+  .contact-method-card p {
+    min-height: auto;
+  }
+
+  .contact-network-card {
+    min-height: 195px;
+    padding: 25px;
+  }
+
+  .contact-collaboration-section {
+    padding-top: 25px;
+    padding-bottom: 75px;
+  }
+
+  .contact-collaboration-card {
+    padding: 35px 24px;
+  }
+
+  .contact-collaboration-card h2 {
+    font-size: 2rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .contact-method-card,
+  .contact-network-card {
+    transition: none;
+  }
+}
+
+/* =========================================
+   MESSAGE PAGE RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+  .message-hero {
+    padding-top: 50px;
+    padding-bottom: 80px;
+  }
+
+  .message-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .message-side-card {
+    position: static;
+  }
+}
+
+@media (max-width: 600px) {
+  .message-hero {
+    padding-top: 35px;
+    padding-bottom: 65px;
+  }
+
+  .message-back-link {
+    margin-bottom: 32px;
+  }
+
+  .message-heading {
+    margin-bottom: 35px;
+  }
+
+  .message-heading h1 {
+    font-size: clamp(2.5rem, 11vw, 3.5rem);
+  }
+
+  .message-heading > p {
+    font-size: 0.96rem;
+  }
+
+  .message-form-card,
+  .message-side-card {
+    padding: 26px 21px;
+  }
+
+  .message-form-heading h2,
+  .message-side-card h2 {
+    font-size: 1.55rem;
+  }
+
+  .message-field input {
+    min-height: 52px;
+  }
+
+  .message-field textarea {
+    min-height: 155px;
+  }
+
+  .message-side-item {
+    padding: 18px 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .message-field input,
+  .message-field textarea,
+  .message-side-item a {
+    transition: none;
+  }
+}

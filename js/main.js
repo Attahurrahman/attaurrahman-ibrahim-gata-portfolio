@@ -174,3 +174,52 @@ if (menuToggle && mainNavigation) {
     }
   });
 }
+// 5. Web3Forms contact message submission
+const contactMessageForm = document.getElementById("contact-message-form");
+const messageFormResult = document.getElementById("message-form-result");
+
+if (contactMessageForm && messageFormResult) {
+  contactMessageForm.addEventListener("submit", async (event) => {
+    event.preventDefault();
+
+    const submitButton = contactMessageForm.querySelector(
+      'button[type="submit"]',
+    );
+
+    const originalButtonText = submitButton.textContent;
+
+    submitButton.disabled = true;
+    submitButton.textContent = "Sending...";
+    messageFormResult.textContent = "";
+    messageFormResult.style.color = "";
+
+    try {
+      const formData = new FormData(contactMessageForm);
+
+      const response = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        body: formData,
+      });
+
+      const result = await response.json();
+
+      if (response.ok && result.success) {
+        messageFormResult.textContent =
+          "Your message has been sent successfully. Thank you for reaching out!";
+        messageFormResult.style.color = "var(--accent-cyan)";
+
+        contactMessageForm.reset();
+      } else {
+        throw new Error(result.message || "Your message could not be sent.");
+      }
+    } catch (error) {
+      messageFormResult.textContent =
+        error.message ||
+        "Something went wrong. Please try again or contact me directly by email.";
+      messageFormResult.style.color = "#e05252";
+    } finally {
+      submitButton.disabled = false;
+      submitButton.textContent = originalButtonText;
+    }
+  });
+}
