@@ -1245,3 +1245,17 @@
     transition: none;
   }
 }
+/* =========================================
+   PROJECT ACTIONS — MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+  .project-actions {
+    align-items: stretch;
+  }
+
+  .project-actions .btn {
+    flex: 1 1 100%;
+    width: 100%;
+  }
+}

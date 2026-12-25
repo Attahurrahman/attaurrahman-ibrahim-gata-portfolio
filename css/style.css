@@ -1583,7 +1583,20 @@ button:focus-visible {
 .about-direction-content .btn {
   margin-top: 16px;
 }
+/* PROJECT ACTIONS */
 
+.project-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.project-actions .btn {
+  flex: 0 1 auto;
+  min-width: 150px;
+}
 /* =========================================
    PROJECTS PAGE — VISUAL DESIGN
 ========================================= */

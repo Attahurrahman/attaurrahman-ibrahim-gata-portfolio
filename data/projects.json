@@ -1,0 +1,46 @@
+{
+  "projects": [
+    {
+      "slug": "al-wahyayn",
+      "title": "Al-Wahyayn Tahfidh Management Portal",
+      "shortTitle": "Tahfidh Management Portal",
+      "category": "Web Application",
+      "status": "Deployed",
+      "featured": true,
+      "visibility": "published",
+      "description": "A web-based management platform developed for Al-Wahyayn Qur'anic Institute to support the organisation and tracking of students' Qur'anic memorisation activities.",
+      "summary": "A digital platform bringing administrative and educational workflows into one management system.",
+      "role": "Primary Developer",
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Cloudflare Workers",
+        "PostgreSQL"
+      ],
+      "caseStudy": "projects/al-wahyayn.html",
+      "liveUrl": "https://tracker.alwahyaynhalqah.org",
+      "githubUrl": "",
+      "visualLabel": "INSTITUTIONAL MANAGEMENT SYSTEM",
+      "visualMark": "AW",
+      "ownershipNote": "Developed for Al-Wahyayn Qur'anic Institute. The platform remains an institutional project."
+    },
+    {
+      "slug": "temporary-layout-test",
+      "title": "Temporary Layout Test",
+      "shortTitle": "Layout Test",
+      "category": "Web Application",
+      "status": "Completed",
+      "featured": false,
+      "visibility": "published",
+      "description": "A temporary project used to verify portfolio project-card layouts.",
+      "summary": "Testing responsive project cards and action buttons.",
+      "role": "Developer",
+      "technologies": ["HTML", "CSS", "JavaScript"],
+      "liveUrl": "https://example.com",
+      "githubUrl": "https://github.com",
+      "visualLabel": "TEMPORARY TEST PROJECT",
+      "visualMark": "TT"
+    }
+  ]
+}
