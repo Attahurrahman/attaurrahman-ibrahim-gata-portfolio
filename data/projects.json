@@ -24,23 +24,6 @@
       "visualLabel": "INSTITUTIONAL MANAGEMENT SYSTEM",
       "visualMark": "AW",
       "ownershipNote": "Developed for Al-Wahyayn Qur'anic Institute. The platform remains an institutional project."
-    },
-    {
-      "slug": "temporary-layout-test",
-      "title": "Temporary Layout Test",
-      "shortTitle": "Layout Test",
-      "category": "Web Application",
-      "status": "Completed",
-      "featured": false,
-      "visibility": "published",
-      "description": "A temporary project used to verify portfolio project-card layouts.",
-      "summary": "Testing responsive project cards and action buttons.",
-      "role": "Developer",
-      "technologies": ["HTML", "CSS", "JavaScript"],
-      "liveUrl": "https://example.com",
-      "githubUrl": "https://github.com",
-      "visualLabel": "TEMPORARY TEST PROJECT",
-      "visualMark": "TT"
     }
   ]
 }
