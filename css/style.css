@@ -401,11 +401,12 @@ button:focus-visible {
   display: block;
   width: 100%;
   height: 2px;
-  margin: 5px 0;
+  flex: 0 0 2px;
+  margin: 0;
+  gap: 5px;
   background: var(--text-primary);
   border-radius: 2px;
 }
-
 /* =========================================
    HOMEPAGE HERO SECTION
 ========================================= */
