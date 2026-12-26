@@ -45,8 +45,7 @@
 
   --blue-primary: #0866c6;
   --blue-highlight: #075bb5;
-  --accent-cyan: #087f83;
-
+  --accent-cyan: #077276;
   --text-primary: #172235;
   --text-secondary: #46566d;
   --text-muted: #65758b;
@@ -3221,12 +3220,13 @@ button:focus-visible {
   opacity: 0.8;
 }
 
-.message-field input:focus,
-.message-field textarea:focus {
-  border-color: var(--blue-primary);
-  box-shadow: 0 0 0 3px color-mix(in srgb, var(--blue-primary) 15%, transparent);
+.message-field input:focus-visible,
+.message-field textarea:focus-visible {
+  border-color: var(--accent-cyan);
+  outline: 2px solid var(--accent-cyan);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent-cyan) 15%, transparent);
 }
-
 .message-submit {
   width: fit-content;
   min-width: 170px;
